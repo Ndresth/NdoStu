@@ -63,7 +63,7 @@ export default function App() {
                   </div>
                   <h3>{p.title}</h3>
                   <p>{p.description}</p>
-                  <a className="project-link" href={safeUrl(p.url)} {...ext} aria-label={`Visitar ${p.title} (abre en nueva pestaña)`}>
+                  <a className="project-link" href={safeUrl(p.url)} {...ext} aria-label={`${hostOf(p.url)}: visitar ${p.title} (abre en nueva pestaña)`}>
                     {hostOf(p.url)} <Icon name="arrowUpRight" size={16} />
                   </a>
                   <span className="project-bar" style={{ background: p.accent }} aria-hidden="true" />

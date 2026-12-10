@@ -13,7 +13,7 @@ export default function SpotlightCard({
 
   const handleMove = (e) => {
     const el = ref.current
-    if (!el) return
+    if (!el || e.pointerType !== 'mouse') return
     const r = el.getBoundingClientRect()
     el.style.setProperty('--mouse-x', `${e.clientX - r.left}px`)
     el.style.setProperty('--mouse-y', `${e.clientY - r.top}px`)
