@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers: sitio estático (sin código de servidor).
+  // Sirve la carpeta dist/ y aplica dist/_headers (cabeceras de seguridad).
+  "name": "ndostu",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": { "enabled": false }
+}
