@@ -107,6 +107,7 @@ h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -0.02em; }
 }
 @keyframes glow-pulse { 50% { opacity: .45; transform: translate(-50%, -50%) scale(.9); } }
 .contact-title { font-size: clamp(2.3rem, 8vw, 4.8rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.035em; }
+.highlight { display: inline-block; padding: 0 .35em .08em; border-radius: .3em; background: #fff; color: #000; }
 .contact-sub { color: #bdbdbd; max-width: 48ch; margin: .5rem 0 0; font-size: clamp(1rem, 2.4vw, 1.15rem); }
 .perks { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: .75rem; }
 .icon { flex-shrink: 0; }

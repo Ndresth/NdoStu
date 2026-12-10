@@ -3,7 +3,6 @@ import ShinyText from './components/reactbits/ShinyText.jsx'
 import GradientText from './components/reactbits/GradientText.jsx'
 import SpotlightCard from './components/reactbits/SpotlightCard.jsx'
 import StarBorder from './components/reactbits/StarBorder.jsx'
-import RotatingText from './components/reactbits/RotatingText.jsx'
 import Icon from './components/Icon.jsx'
 import { PROJECTS, SERVICES, SOCIALS } from './data/content.js'
 import { safeUrl, hostOf } from './lib/safeUrl.js'
@@ -92,7 +91,7 @@ export default function App() {
           <h2 className="contact-title">
             Haz que tu negocio
             <br />
-            <RotatingText texts={['venda más', 'se vea pro', 'llegue lejos', 'abra 24/7']} />
+            <span className="highlight">venda más</span>
             <br />
             <GradientText colors={['#ffffff', '#7a7a7a', '#ffffff']}>en internet.</GradientText>
           </h2>
