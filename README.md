@@ -40,6 +40,8 @@ Proyectos, servicios y redes: `src/data/content.js`.
 - Sin `dangerouslySetInnerHTML`, sin formularios, sin scripts de terceros, sin cookies.
 - Sourcemaps desactivados en producción. `npm audit`: 0 vulnerabilidades.
 
-## Deploy en Netlify
+## Deploy
 
-Conecta el repo; `netlify.toml` ya define build (`npm ci && npm run build`) y publicación (`dist`).
+Producción: Cloudflare Workers — https://ndostu.ylobo.workers.dev (config en `wrangler.jsonc`). Cada push a `master` se publica solo y Cloudflare aplica `public/_headers`.
+
+`netlify.toml` se mantiene por si se vuelve a usar Netlify.

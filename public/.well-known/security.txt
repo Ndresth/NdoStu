@@ -1,4 +1,4 @@
 Contact: https://www.instagram.com/nodo_digitalstudio/
 Expires: 2027-12-10T00:00:00.000Z
 Preferred-Languages: es, en
-Canonical: https://nododigitalstudioyl.netlify.app/.well-known/security.txt
+Canonical: https://ndostu.ylobo.workers.dev/.well-known/security.txt
