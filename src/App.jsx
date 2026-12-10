@@ -3,6 +3,7 @@ import ShinyText from './components/reactbits/ShinyText.jsx'
 import GradientText from './components/reactbits/GradientText.jsx'
 import SpotlightCard from './components/reactbits/SpotlightCard.jsx'
 import StarBorder from './components/reactbits/StarBorder.jsx'
+import RotatingText from './components/reactbits/RotatingText.jsx'
 import { PROJECTS, SERVICES, SOCIALS } from './data/content.js'
 import { safeUrl, hostOf } from './lib/safeUrl.js'
 
@@ -85,9 +86,25 @@ export default function App() {
         </section>
 
         <section id="contacto" className="section contact">
-          <Logo size="lg" />
-          <BlurText as="h2" text="¿Tienes un negocio? Hagamos su página." className="contact-title" />
-          <p className="section-sub">Escríbenos por mensaje directo en nuestras redes.</p>
+          <div className="contact-glow" aria-hidden="true" />
+          <ShinyText text="¿TIENES UN NEGOCIO?" speed={3} className="eyebrow" />
+          <h2 className="contact-title">
+            Haz que tu negocio
+            <br />
+            <RotatingText texts={['venda más', 'se vea pro', 'llegue lejos', 'abra 24/7']} />
+            <br />
+            <GradientText colors={['#ffffff', '#7a7a7a', '#ffffff']}>en internet.</GradientText>
+          </h2>
+          <p className="contact-sub">
+            Tus clientes te buscan en Google y en redes. Que encuentren una página que dé confianza y los lleve directo a tu WhatsApp.
+          </p>
+          <ul className="perks" aria-label="Incluye">
+            <li>⚡ Carga rápida</li>
+            <li>📱 Perfecta en celular</li>
+            <li>🔒 Segura con HTTPS</li>
+            <li>💬 Pedidos por WhatsApp</li>
+          </ul>
+          <p className="contact-cta">Escríbenos hoy y empieza tu página 👇</p>
           <ul className="socials">
             {SOCIALS.map((s) => (
               <li key={s.name}>
