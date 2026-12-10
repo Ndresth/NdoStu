@@ -83,7 +83,7 @@ h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -0.02em; }
 .project-tag { font-size: .72rem; border: 1px solid; padding: .2rem .6rem; border-radius: 999px; letter-spacing: .03em; }
 .project h3 { font-size: 1.5rem; margin-top: .4rem; }
 .project p { color: var(--muted); margin: 0; flex: 1; }
-.project-link { font-weight: 600; text-decoration: none; margin-top: .5rem; word-break: break-all; }
+.project-link { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; text-decoration: none; margin-top: .5rem; word-break: break-all; }
 .project-link::after { content: ''; position: absolute; inset: 0; } /* toda la tarjeta clicable */
 .project-link:hover { text-decoration: underline; }
 .project-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; transition: width .4s ease; }
@@ -109,8 +109,11 @@ h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -0.02em; }
 .contact-title { font-size: clamp(2.3rem, 8vw, 4.8rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.035em; }
 .contact-sub { color: #bdbdbd; max-width: 48ch; margin: .5rem 0 0; font-size: clamp(1rem, 2.4vw, 1.15rem); }
 .perks { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: .75rem; }
-.perks li { border: 1px solid #2a2a2a; background: #0d0d0d; border-radius: 999px; padding: .45rem .9rem; font-size: .88rem; }
-.contact-cta { font-weight: 700; margin: 1.25rem 0 0; }
+.icon { flex-shrink: 0; }
+.perks li { display: inline-flex; align-items: center; gap: .5rem; letter-spacing: .01em; border: 1px solid #2a2a2a; background: #0d0d0d; border-radius: 999px; padding: .45rem .9rem; font-size: .88rem; }
+.contact-cta { display: inline-flex; align-items: center; gap: .5rem; font-weight: 700; margin: 1.25rem 0 0; }
+.contact-cta .icon { animation: nudge 2s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(4px); } }
 .socials { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1rem; }
 .social-name { display: block; font-size: 1.05rem; }
 .social-handle { display: block; color: var(--muted); font-weight: 400; font-size: .85rem; }

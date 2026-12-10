@@ -4,6 +4,7 @@ import GradientText from './components/reactbits/GradientText.jsx'
 import SpotlightCard from './components/reactbits/SpotlightCard.jsx'
 import StarBorder from './components/reactbits/StarBorder.jsx'
 import RotatingText from './components/reactbits/RotatingText.jsx'
+import Icon from './components/Icon.jsx'
 import { PROJECTS, SERVICES, SOCIALS } from './data/content.js'
 import { safeUrl, hostOf } from './lib/safeUrl.js'
 
@@ -64,7 +65,7 @@ export default function App() {
                   <h3>{p.title}</h3>
                   <p>{p.description}</p>
                   <a className="project-link" href={safeUrl(p.url)} {...ext} aria-label={`Visitar ${p.title} (abre en nueva pestaña)`}>
-                    {hostOf(p.url)} <span aria-hidden="true">↗</span>
+                    {hostOf(p.url)} <Icon name="arrowUpRight" size={16} />
                   </a>
                   <span className="project-bar" style={{ background: p.accent }} aria-hidden="true" />
                 </SpotlightCard>
@@ -99,12 +100,12 @@ export default function App() {
             Tus clientes te buscan en Google y en redes. Que encuentren una página que dé confianza y los lleve directo a tu WhatsApp.
           </p>
           <ul className="perks" aria-label="Incluye">
-            <li>⚡ Carga rápida</li>
-            <li>📱 Perfecta en celular</li>
-            <li>🔒 Segura con HTTPS</li>
-            <li>💬 Pedidos por WhatsApp</li>
+            <li><Icon name="zap" size={16} />Carga rápida</li>
+            <li><Icon name="phone" size={16} />Perfecta en celular</li>
+            <li><Icon name="lock" size={16} />Segura con HTTPS</li>
+            <li><Icon name="chat" size={16} />Pedidos por WhatsApp</li>
           </ul>
-          <p className="contact-cta">Escríbenos hoy y empieza tu página 👇</p>
+          <p className="contact-cta">Escríbenos hoy y empieza tu página <Icon name="arrowDown" size={18} /></p>
           <ul className="socials">
             {SOCIALS.map((s) => (
               <li key={s.name}>
